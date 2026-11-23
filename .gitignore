@@ -5,3 +5,6 @@ data/cache/
 checkpoints/
 .venv/
 .DS_Store
+
+# private planning doc, not for publication
+BUILD_PLAN.md

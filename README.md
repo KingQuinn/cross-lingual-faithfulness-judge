@@ -115,7 +115,6 @@ The experiments run on Colab:
 
 ```
 PROTOCOL.md      research questions, rubric, hypotheses, data, metrics, decision rules (fixed in advance)
-BUILD_PLAN.md    phases, datasets, models, milestones
 judge/
   text.py        normalisation, numbers, severity rules, robustness transforms, language word lists
   construct.py   passages, document splits, constructions, gold reasoning traces, robustness copies
