@@ -1,15 +1,7 @@
-# data construction
-datasets
-sacrebleu
-google-genai
-# open-model judges and fine-tuning (Colab GPU)
-torch
-transformers>=4.51
-accelerate
-bitsandbytes
-peft
-# analysis and tests
-numpy
+# local: build the pairs, run the tests, analyse results
 pandas
+scipy
 matplotlib
 pytest
+# GPU (Colab): scoring with vLLM; installed in experiment.ipynb
+# vllm
